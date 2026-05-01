@@ -5,7 +5,7 @@ const experienceSchema = new mongoose.Schema({
     jobtitle: { type: String, required: true },
     location: { type: String, required: true },
     startdate: { type: String, required: true },
-    enddate: { type: String },
+    enddate: { type: String }, //description borttaget pga irrelevant
 });
 
 export default mongoose.model("experience", experienceSchema);

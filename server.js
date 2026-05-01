@@ -20,7 +20,7 @@ app.get("/", (req, res) => {
 res.send("Servern funkar");
 });
 
-app.listen(process.env.PORT || 5000, () => {
+app.listen(process.env.PORT || 5000, () => { //backup när mongo-url inte fungerar
     console.log("Servern funkar på port 5000");
 });
 
